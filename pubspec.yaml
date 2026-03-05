@@ -1,0 +1,52 @@
+name: nubiqta
+description: Nubiqta - inventario basico offline
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  bloc: ^9.0.1
+  equatable: ^2.0.7
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.5.2
+  flutter_bloc: ^9.1.1
+  flutter_localizations:
+    sdk: flutter
+  flutter_svg: ^2.2.3
+  google_fonts: ^8.0.2
+  image_picker: ^1.1.2
+  intl: ^0.20.2
+  lottie: ^3.3.2
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  shared_preferences: ^2.3.5
+  sqflite: ^2.3.3
+
+dev_dependencies:
+  bloc_test: ^10.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  mocktail: ^1.0.4
+  sqflite_common_ffi: ^2.3.6
+  very_good_analysis: ^10.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/onboarding/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/logo.png
+  remove_alpha_ios: true
